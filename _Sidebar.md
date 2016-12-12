@@ -1,4 +1,4 @@
-Elementos de las secciones:
+# Elementos de las secciones:
 
 #### La Mente
 
