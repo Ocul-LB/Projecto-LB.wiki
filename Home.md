@@ -1,5 +1,6 @@
 <img align="right" src ="https://i.imgur.com/8meLXW7.jpg" width="100" height="100"/>
 # Projecto-LB 1.1.0
+[_**Click para ver mas grande**_](https://github.com/Ocul-LB/Projecto-LB/blob/master/README.md)
 
 **Estas son recomendaciones** cuyo objetivo es ayudarte al despertar de la conciencia, la iniciacion en el mundo del esoterismo, ocultimo, misterios menores etc.<br>
 
