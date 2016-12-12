@@ -8,6 +8,7 @@
 2. [Auto Sugestión](https://github.com/Ocul-LB/Projecto-LB/blob/master/La-Mente/Auto%20Sugesti%C3%B3n.md)
 3. [Axiomas Hermeticos](https://github.com/Ocul-LB/Projecto-LB/blob/master/La-Mente/Axiomas%20Hermeticos.md)
 4. [Qué es la Visualiación y Técnicas para empezar](https://github.com/Ocul-LB/Projecto-LB/blob/master/La-Mente/Qu%C3%A9%20es%20la%20Visualiaci%C3%B3n%20y%20T%C3%A9cnicas%20para%20empezar.md)
+
 [**Ver mas ...**](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-la-Mente)
 
 ### Astral
@@ -18,6 +19,7 @@
 2. [Preparacion](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/Preparacion.md)
 3. [Mi forma de salir al astral](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/Mi%20forma%20de%20salir%20al%20astral.md)
 4. [Proyeccion Astral Manteniendo la consciencia](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral
+
 [**Ver mas ...**](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-Astral)
 
 ### Kinesis
@@ -33,4 +35,5 @@
  4. [Tecnica Basica.md](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Tecnica%20Basica.md)
  5. [Mas Tecnicas](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Tecnicas.md)
  6. [Telekinesis con objetos grandes](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Telekinesis%20con%20objetos%20grandes.md)
+
 [**Ver mas ...**](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-Kinesis)
