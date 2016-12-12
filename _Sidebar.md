@@ -1,8 +1,8 @@
 # Elementos de las secciones:
 
-### La Mente
+### [La Mente](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-la-Mente)
 
-[Ir a la carpeta](https://github.com/Ocul-LB/Projecto-LB/tree/master/La-Mente)
+[_Ir a la carpeta_](https://github.com/Ocul-LB/Projecto-LB/tree/master/La-Mente)
 
 1. [Control de Pensamientos](https://github.com/Ocul-LB/Projecto-LB/blob/master/La-Mente/Control%20de%20Pensamientos.md)
 2. [Auto Sugestión](https://github.com/Ocul-LB/Projecto-LB/blob/master/La-Mente/Auto%20Sugesti%C3%B3n.md)
@@ -13,9 +13,9 @@
 
 <hr/>
 
-### Astral
+### [Astral](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-Astral)
 
-[Ir a la carpeta](https://github.com/Ocul-LB/Projecto-LB/tree/master/Astral)
+[_Ir a la carpeta_](https://github.com/Ocul-LB/Projecto-LB/tree/master/Astral)
 
 1. [Libro - Audiolibro Aventuras fuera del cuerpo](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/[Libro%20-%20Audiolibro]%20Aventuras%20fuera%20del%20cuerpo.md)
 2. [Preparacion](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/Preparacion.md)
@@ -26,9 +26,9 @@
 
 <hr/>
 
-### Kinesis
+### (Kinesis)[https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-Kinesis]
 
-[Ir a la carpeta](https://github.com/Ocul-LB/Projecto-LB/tree/master/kinesis)
+[_Ir a la carpeta_](https://github.com/Ocul-LB/Projecto-LB/tree/master/kinesis)
 
 1. [Preparacion](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Preparacion.md)
 2. [Telekinesis conceptos, teorias y consejos](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Telekinesis%20conceptos%2C%20teorias%20y%20consejos.md)
