@@ -1,4 +1,4 @@
-## [Inicio](https://github.com/Ocul-LB/Projecto-LB/wiki)<img align="left" src="https://i.imgur.com/GodtzYG.png" width=30>
+## [`Inicio`](https://github.com/Ocul-LB/Projecto-LB/wiki)<a href="https://github.com/Ocul-LB/Projecto-LB/wiki"><img align="left" src="https://i.imgur.com/GodtzYG.png" width=30></a>
 
 ### [La Mente](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-la-Mente)
 
