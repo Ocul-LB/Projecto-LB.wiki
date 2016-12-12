@@ -1,5 +1,9 @@
 ## Él todo es mente; el Universo es mental
+[_**Click para ver mas grande o si estas en un movil**_](https://github.com/Ocul-LB/Projecto-LB/blob/master/La-Mente/README.md)
+
 Esta seccion fue creada con el objetivo de que comprendas todo lo necesario para poder dominar cada cosa del universo mental.
+
+
 
 <p align="center"><img src="https://i.imgur.com/ozFCemH.jpg" height="200" lenght="200"></p>
 
