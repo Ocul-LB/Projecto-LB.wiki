@@ -1,4 +1,5 @@
 ## Manejo y Desarrollo de Kinesis
+[_**Click para ver mas grande o si estas en un movil**_](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/README.md)
 
 
 En esta seccion podras aprender lo basico de manejo de energias enfocando a la telekinesis, Espero hayas leido toda la introduccion del [proyecto-LB (Ver aqui)](https://github.com/Ocul-LB/Projecto-LB)
