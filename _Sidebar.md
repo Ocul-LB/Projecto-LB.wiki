@@ -11,6 +11,7 @@
 
  [**Ver mas ...**](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-la-Mente)
 <hr/>
+
 ### Astral
 
 [Ir a la carpeta](https://github.com/Ocul-LB/Projecto-LB/tree/master/Astral)
@@ -22,6 +23,7 @@
 
  [**Ver mas ...**](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-Astral)
 <hr/>
+
 ### Kinesis
 
 [Ir a la carpeta](https://github.com/Ocul-LB/Projecto-LB/tree/master/kinesis)
