@@ -1,6 +1,6 @@
 # Elementos de las secciones:
 
-## [Pagina de Inicio](https://github.com/Ocul-LB/Projecto-LB/wiki)
+## [`Pagina de Inicio`](https://github.com/Ocul-LB/Projecto-LB/wiki)
 
 ### [La Mente](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-la-Mente)
 
