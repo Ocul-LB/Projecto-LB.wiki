@@ -26,7 +26,7 @@
 
 <hr/>
 
-### (Kinesis)[https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-Kinesis]
+### [Kinesis](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-Kinesis)
 
 [_Ir a la carpeta_](https://github.com/Ocul-LB/Projecto-LB/tree/master/kinesis)
 
