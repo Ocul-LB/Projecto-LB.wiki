@@ -43,5 +43,5 @@ Elementos de las secciones:
  4. [Proteccion a traves de la Visualiacion](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Practica/Proteccion%20a%20traves%20de%20la%20Visualiacion.md)
  5. [Doblando una cuchara](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Practica/Doblando%20una%20Cuchara.md)
 6. [Doblando y Visualizando](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Practica/Doblando%20y%20Visualizacion.md)
-7. [Mueve la psiwheel con tu aura](https://github.com/
+7. [Mueve la psiwheel con tu aura](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Practica/Mueve%20la%20psiwheel%20con%20tu%20aura.md)
 
