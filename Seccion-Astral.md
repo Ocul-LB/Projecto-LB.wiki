@@ -1,4 +1,6 @@
 ##Seccion de Salidas en astral o proyecciones de la conciencia
+[_**Click para ver mas grande o si estas en un movil**_](
+https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/README.md)
 
 Aqui te mostraremos algunos metodos utilizados para las practidas de desdoblamiento astral
 
