@@ -20,7 +20,7 @@
 1. [Libro - Audiolibro Aventuras fuera del cuerpo](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/[Libro%20-%20Audiolibro]%20Aventuras%20fuera%20del%20cuerpo.md)
 2. [Preparacion](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/Preparacion.md)
 3. [Mi forma de salir al astral](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/Mi%20forma%20de%20salir%20al%20astral.md)
-4. [Proyeccion Astral Manteniendo la consciencia](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral
+4. [Proyeccion Astral Manteniendo la consciencia](https://github.com/Ocul-LB/Projecto-LB/blob/master/Astral/Proyeccion%20Astral%20Manteniendo%20la%20consciencia.md)
 
  [**Ver mas ...**](https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-Astral)
 
