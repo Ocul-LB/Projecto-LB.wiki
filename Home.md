@@ -25,16 +25,16 @@ Te recuerdo que todos los vídeos aquí, es posible que en un futuro tengas que 
 
 ### Primera parte (Preparación y concientización )
 
-Este primer vídeo corresponde a una lista de reproducción ordenada, es necesario que veas todos los vídeos y los comprendas. Inicia desde aquí ["El Despertar De La Conciencia"](https://www.youtube.com/watch?v=NGY0lHVWv5s&list=PLetK2kw7DGpgcZSQKxC676u_q-RJGiTid&index=5) (Allí se trabaja la meditación, muerte del ego, alquimia y preparación para las salidas en cuerpo astral o proyección de la conciencia en planos superiores)
+Este primer vídeo corresponde a una lista de reproducción ordenada, es necesario que veas todos los vídeos y los comprendas. Inicia desde aquí ["(Vídeo 1)El Despertar De La Conciencia"](https://www.youtube.com/watch?v=NGY0lHVWv5s&list=PLetK2kw7DGpgcZSQKxC676u_q-RJGiTid&index=5) (Allí se trabaja la meditación, muerte del ego, alquimia y preparación para las salidas en cuerpo astral o proyección de la conciencia en planos superiores)
 
 <p align="center">
 <img src="https://i.imgur.com/pivfYme.jpg?1" title="Carl Jung" height="300" width="400">
 </p>
 
  
-Por si necesitas animarte para meditar, mira el video ["El Aquí y ahora"](https://www.youtube.com/watch?v=f1gPJ8mXasI) (Los vídeos de este canal los recomiendo mas abajo cuando hayas leído profundamente las leyes herméticas, sino algunas cosas podrían resultarte contradictorias o confusas, así que mejor no veas ninguno aparte de este mas si no has profundizado en el hermetismo)
+Por si necesitas animarte para meditar, mira ["(Vídeo 2)El Aquí y ahora"](https://www.youtube.com/watch?v=f1gPJ8mXasI) (Los vídeos de este canal los recomiendo mas abajo cuando hayas leído profundamente las leyes herméticas, sino algunas cosas podrían resultarte contradictorias o confusas, así que mejor no veas ninguno aparte de este mas si no has profundizado en el hermetismo)
 
-Si deseas ve, [Meditación y energia](https://www.youtube.com/watch?v=hdAFjl3EVG4&feature=share), resulta un poco interesante.
+Si deseas ve, [(Vídeo Opcional)Meditación y energia](https://www.youtube.com/watch?v=hdAFjl3EVG4&feature=share), resulta un poco interesante.
 
 **Meditación:** 
 > Entiéndase usualmente se practican tres ideas en la meditación *(En cualquier meditación la persona se debe relajar, pero no te fuerces, hazlo de manera natural, vacía tu mente, pero deja que fluya naturalmente, no oprimas tus pensamientos para no pensar)*, Hay al menos objetivos en cada una, En la **primera** Meditas para vaciar tu mente de todo pensamiento (De manera natural sin forzar la mente), y por alcanzar un estado muy elevado de conciencia, la **segunda** tu meditas para entrar en un estado consciente y empezar a buscar y comprender dentro de ti cada defecto eliminar o polarizar esos defectos (De manera natural, no te fuerces mucho a hacerlo), y la **tercera** es que tu meditas para transmutar tus energías, bien sea ki, psi, sexual, esto para que tu intimo te ayude a eliminar los defectos encontrados en la "segunda meditación" (Insisto, todo de manera muy natural, sin sobre esforzarse).
@@ -71,14 +71,14 @@ para de adentrarse en la segunda parte aspiro que hayan visto todos los vídeos 
 
 ### Segunda parte (El universo y la Mente)
 Los invito a tomar una noción básica de las leyes herméticas (leyes casi no debatibles ante la física moderna, salvo algunas como el karma o dharma)
-[Leyes Metafisicas](https://www.youtube.com/watch?v=q58CDOw2jnY)
+[(Vídeo 3)Leyes Metafisicas](https://www.youtube.com/watch?v=q58CDOw2jnY)
  
 Ahora seria bueno ver las leyes herméticas a fondo (este vídeo dura casi 4 horas)
 es de un maestro conocido como hermes trismegistro (en la biblia creo que se le conoce como enoc)
-[El Kybalion - Tres iniciados](https://www.youtube.com/watch?v=4QmmmCPKKEs) (Este es un audio libro, si gustan pueden buscarlo en su versio PDF)
+[(Vídeo 4)El Kybalion - Tres iniciados](https://www.youtube.com/watch?v=4QmmmCPKKEs) (Este es un audio libro, si gustan pueden buscarlo en su versio PDF)
  
 Este vídeo corresponde a una supuesta enseñanza de las tablas de esmeralda de thoth (es un Dios venerado por los egipcio y a quien realmente hace referencia es al mismo hermes trismegistro) os lo he sugerido, dado que tiene algunas afirmaciones de las que podéis aprender bastante.
-[Las tablas esmeralda de Thoth](https://www.youtube.com/watch?v=IBOA8e9qV7g)
+[(Vídeo 5)Las tablas esmeralda de Thoth](https://www.youtube.com/watch?v=IBOA8e9qV7g)
 
 En este punto ya deberías estar practicando las salidas en astral, si es que ya no saliste, de igual manera esto puede tardar mucho o muy poco, depende de tus niveles de conciencia y la voluntad. Te aconsejo seas natural, no te apresures ni te desesperes, *"las cosas grandes crecen en silencio"*.
 
@@ -102,28 +102,28 @@ Nota:
 <a href="https://github.com/Ocul-LB/Projecto-LB/wiki/Seccion-de-Kinesis"><b>Seccion de Kinesis</b></a>
 </p>
 
-También seria bueno escuchar `"los grandes iniciados Los Misterios de Egipto"`. Edouard Schure,  https://www.youtube.com/watch?v=N802kP328w0
+(Vídeo opcional)También seria bueno escuchar `"los grandes iniciados Los Misterios de Egipto"`. Edouard Schure,  https://www.youtube.com/watch?v=N802kP328w0
  
 <hr/> 
 ### Tercera Parte (Abriendo las alas)
 
 Importantes, los siguientes vídeos solo míralos preferiblemente después de haber profundizado las leyes herméticas  <br/>
 
-1. [Método de ilumnacion](https://www.youtube.com/watch?v=J_ncTEs92ME) (Un vídeo para meditar mas profundamente con sabias e interesantes recomendaciones)
+1. [(Vídeo 6)Método de ilumnacion](https://www.youtube.com/watch?v=J_ncTEs92ME) (Un vídeo para meditar mas profundamente con sabias e interesantes recomendaciones)
 
-  1. [Espiritualidad según Lao Tse](https://www.youtube.com/watch?v=Pjfkxw36P_s&t)
-  2. [La religión Según Lao Tse](https://www.youtube.com/watch?v=yijRIjELQ9g)
+  1. [(Vídeo 7)Espiritualidad según Lao Tse](https://www.youtube.com/watch?v=Pjfkxw36P_s&t)
+  2. [(Vídeo 8)La religión Según Lao Tse](https://www.youtube.com/watch?v=yijRIjELQ9g)
  
-2. [El Ego](https://www.youtube.com/watch?v=uN6Wxr2bQ8I) (*__No__ lo veas si tu __NO__ has aprendido en profundidad las leyes hermeticas*, Aqui se habla Sobre el ego, sin embargo hay una afirmación "el ego no se puede eliminar", es solo una percepción, el autor lo trata como la ley hermetica de los polos, ya que todo lo opuesto difiere solo en grados, entonces para el no se esta eliminando se esta polarizando, ustedes llamenlo eliminar el ego o polarizar, como desean y sientan que es mejor, mas no se irriten ni se confundan por esta idea, por eso insisto en que lean las leyes hermeticas sino esto les parece muy contradictorio... EL ego es malo, deberían polarizarlo o eliminarlo, esto lo han enseñado innumerables maestros, no tienen que vivir con el.)
+2. [(Vídeo 9)El Ego](https://www.youtube.com/watch?v=uN6Wxr2bQ8I) (*__No__ lo veas si tu __NO__ has aprendido en profundidad las leyes hermeticas*, Aqui se habla Sobre el ego, sin embargo hay una afirmación "el ego no se puede eliminar", es solo una percepción, el autor lo trata como la ley hermetica de los polos, ya que todo lo opuesto difiere solo en grados, entonces para el no se esta eliminando se esta polarizando, ustedes llamenlo eliminar el ego o polarizar, como desean y sientan que es mejor, mas no se irriten ni se confundan por esta idea, por eso insisto en que lean las leyes hermeticas sino esto les parece muy contradictorio... EL ego es malo, deberían polarizarlo o eliminarlo, esto lo han enseñado innumerables maestros, no tienen que vivir con el.)
 
-3. [El poder de la Mente](https://www.youtube.com/watch?v=zupOEzsTwdY) (opcional e interesante: si has trabajado con telekinesis te vendrá de maravilla este vídeo)
+3. [(Vídeo 10)El poder de la Mente](https://www.youtube.com/watch?v=zupOEzsTwdY) (opcional e interesante: si has trabajado con telekinesis te vendrá de maravilla este vídeo)
 
 ### Cuarta Parte (El principio el despertar)
 
 A partir de este momento ya sois aves libres, solo queda ofrecerles nuestras ultimas recomendaciones
 
 1. Ve de nuevo lo que creas conveniente, siempre habrán cosas por comprender en la medida en que tu conciencia se abra.
-2. Podrías aprender del canal ["Dios según Buda"](https://www.youtube.com/channel/UCD_BAhz0prQfWVPm9Fqr82w/videos) o mejor mira [su lista de reproduccion](https://www.youtube.com/channel/UCD_BAhz0prQfWVPm9Fqr82w/playlists), **ellos expresan las distintas filosofía, sabiduría e ideología de los maestros (Buda, Jesus, Lao Tse, Osho, Maoma, krisna, etc..)**, que nos precedieron y que el mundo los ha considera iluminados, os aseguro que allí podéis aprender demasiado, y comprender cuando estéis en la practica (recordad que si no practicáis y experimentáis, entonces solo tenéis basura en vuestra cabeza y por lo tanto nunca llegareis a comprender sus palabras.)
+2. Podrías aprender de [(Canal de Youtube)"Dios según Buda"](https://www.youtube.com/channel/UCD_BAhz0prQfWVPm9Fqr82w/videos) o mejor mira [su lista de reproduccion](https://www.youtube.com/channel/UCD_BAhz0prQfWVPm9Fqr82w/playlists), **ellos expresan las distintas filosofía, sabiduría e ideología de los maestros (Buda, Jesus, Lao Tse, Osho, Maoma, krisna, etc..)**, que nos precedieron y que el mundo los ha considera iluminados, os aseguro que allí podéis aprender demasiado, y comprender cuando estéis en la practica (recordad que si no practicáis y experimentáis, entonces solo tenéis basura en vuestra cabeza y por lo tanto nunca llegareis a comprender sus palabras.)
 3. No os volváis locos con las distintas filosofías, sean naturales, dejen que su ser interior los guía, recordad esto, *__`"No os centréis en conocer avariciosamente, en si hay un Dios o no, enfocaros en la conciencia y luego todo lo que querías saber vendrá y tocara a su puerta, todo llegara por añadidura"`__*
 4. Lo que habéis aprendido de la alquimia en la primera parte (Transmutación y muerte del ego), es fundamental y os recomiendo trabajéis en ello con naturalidad, de esta forma empezareis a sentir los síntomas para las salidas en astral, si es que ha este punto no lo habéis logrado.
 
