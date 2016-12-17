@@ -36,7 +36,7 @@
  1. [Alquimia](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Alquimia%20Teoria.md)
  2. [Grados psi kappa o gamma](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Grados%20psi%20kappa%20o%20gamma.md)
  3. [Moviendo el psiwhell](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Moviendo%20el%20psiwhell.md)
- 4. [Tecnica Basica.md](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Tecnica%20Basica.md)
+ 4. [Tecnica Basica](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Tecnica%20Basica.md)
  5. [Mas Tecnicas](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Tecnicas.md)
  6. [Telekinesis con objetos grandes](https://github.com/Ocul-LB/Projecto-LB/blob/master/kinesis/Teoria/Telekinesis%20con%20objetos%20grandes.md)
 
