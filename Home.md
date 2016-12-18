@@ -2,7 +2,7 @@
 # Projecto-LB 1.1.0
 [_**Click para ver mas grande o si estas en un movil**_](https://github.com/Ocul-LB/Projecto-LB/blob/master/README.md)
 
-**Estas son recomendaciones** cuyo objetivo es ayudarte al despertar de la conciencia, la iniciación en el mundo del esoterismo, ocultismo, misterios menores etc.<br>
+**Estas son recomendaciones** cuyo objetivo es ayudarte al despertar de la conciencia<br>
 
 <p align="center">
 <img src="https://i.imgur.com/XjNHJcO.jpg" title="Lao Tse">
