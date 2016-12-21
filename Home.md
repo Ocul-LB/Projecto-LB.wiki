@@ -72,7 +72,9 @@ para de adentrarse en la segunda parte aspiro que hayan visto todos los vídeos 
 ### Segunda parte (El universo y la Mente)
 Los invito a tomar una noción básica de las leyes herméticas (leyes casi no debatibles ante la física moderna, salvo algunas como el karma o dharma)
 [(Vídeo 3)Leyes Metafisicas](https://www.youtube.com/watch?v=q58CDOw2jnY)
- 
+
+Mira [(Vídeo 3.1)Comprendiendo al maestro Jesus](https://www.youtube.com/watch?v=7DKrJwLXYS0)
+
 Ahora seria bueno ver las leyes herméticas a fondo (este vídeo dura casi 4 horas)
 es de un maestro conocido como hermes trismegistro (en la biblia creo que se le conoce como enoc)
 [(Vídeo 4)El Kybalion - Tres iniciados](https://www.youtube.com/watch?v=4QmmmCPKKEs) (Este es un audio libro, si gustan pueden buscarlo en su versio PDF)
