@@ -138,7 +138,7 @@ A partir de este momento ya sois aves libres, solo queda ofrecerles nuestras ult
 cuidada. ¡no dejes que se extinga la llama!". El Kybalion<br/>
 Haced la gran obra, ayudad pues a despertar a las masas, pasad los valiosísimos conocimientos cuando hayáis madurado espiritualmente_** 
 <hr/>
-<br/> <div id="Interes"/>
+<div id="Interes"/>
 ### Vídeos De interés  (Informacion acerca de las elites, sociedades secretas, etc.) <br/>
 
 * [Lo que debes saber de los roschild](https://www.youtube.com/watch?v=OwhablPzATE)<br/>
