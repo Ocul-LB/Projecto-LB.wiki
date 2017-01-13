@@ -34,7 +34,7 @@ El primer vídeo corresponde a una lista de reproducción ordenada, es necesario
 </p>
 
  
-Por si necesitas animarte para meditar, te pido veas ["(Vídeo 2)Aprende a relajarte totalmente"](https://www.youtube.com/watch?v=ARqBlP_JjSM), si tienes problemas con tu mente entonces mira, ["(Vídeo 2.2)Cómo Detener A La Mente?"](https://www.youtube.com/watch?v=GIz5djgK5uY)(Los vídeos de ambos canales los recomiendo mas abajo, cuando hayas leído profundamente las leyes herméticas, sino algunas cosas podrían resultarte contradictorias o confusas, así que mejor no veas ninguno fuera de los anteriormente mencionados.)
+Por si necesitas animarte para meditar, mira ["(Vídeo 2)Aprende a relajarte totalmente"](https://www.youtube.com/watch?v=ARqBlP_JjSM), si tienes problemas con tu mente entonces mira, ["(Vídeo 2.2)Cómo Detener A La Mente?"](https://www.youtube.com/watch?v=GIz5djgK5uY)(Los vídeos de ambos canales los recomiendo mas abajo, cuando hayas leído profundamente las leyes herméticas, sino algunas cosas podrían resultarte contradictorias o confusas, así que mejor no veas ninguno fuera de los anteriormente mencionados.)
 
 Si deseas ve, [(Vídeo Opcional)Meditación y energia](https://www.youtube.com/watch?v=hdAFjl3EVG4&feature=share), resulta un poco interesante.
 
