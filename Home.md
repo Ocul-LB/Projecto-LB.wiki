@@ -27,7 +27,7 @@ Te recuerdo que todos los vídeos aquí, es posible que en un futuro tengas que 
 <div id="Parte1"/>
 ### Primera parte (Preparación y concientización ) 
 
-Este primer vídeo corresponde a una lista de reproducción ordenada, es necesario que veas todos los vídeos y los comprendas. Antes de iniciar con el primero, te recomiendo veas mira ["(Vídeo 0)El Aquí y ahora"](https://www.youtube.com/watch?v=f1gPJ8mXasI). El primero Inicia desde aquí ["(Vídeo 1)El Despertar De La Conciencia"](https://www.youtube.com/watch?v=NGY0lHVWv5s&list=PLetK2kw7DGpgcZSQKxC676u_q-RJGiTid&index=5) (Allí se trabaja la meditación, muerte del ego, alquimia y preparación para las salidas en cuerpo astral o proyección de la conciencia en planos superiores) **Nota: Ve viendo tambien los videos 2 - 2.1 - 2.2 ... etc**
+El primer vídeo corresponde a una lista de reproducción ordenada, es necesario que veas todos los vídeos y los comprendas. Antes de iniciar con el primero, te pido que veas ["(Vídeo 0)El Aquí y ahora"](https://www.youtube.com/watch?v=f1gPJ8mXasI). El primero Inicia desde aquí ["(Vídeo 1)El Despertar De La Conciencia"](https://www.youtube.com/watch?v=NGY0lHVWv5s&list=PLetK2kw7DGpgcZSQKxC676u_q-RJGiTid&index=5) (Allí se trabaja la meditación, muerte del ego, alquimia y preparación para las salidas en cuerpo astral o proyección de la conciencia en planos superiores) **Nota: Ve viendo tambien los videos 2 - 2.1 - 2.2 ... etc**
 
 <p align="center">
 <img src="https://i.imgur.com/DWWiyMb.png" title="Carl Jung" height="300" width="400">
