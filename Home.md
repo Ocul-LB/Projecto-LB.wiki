@@ -81,6 +81,11 @@ Mira [(Vídeo 3.1)Comprendiendo al maestro Jesus](https://www.youtube.com/watch?
 Ahora seria bueno ver las leyes herméticas a fondo (este vídeo dura casi 4 horas)
 es de un maestro conocido como hermes trismegistro (en la biblia creo que se le conoce como enoc)
 [(Vídeo 4)El Kybalion - Tres iniciados](https://www.youtube.com/watch?v=4QmmmCPKKEs) (Este es un audio libro, si gustan pueden buscarlo en su versio PDF)
+
+<p align="center">
+<img src="https://i.imgur.com/xTBMPuv.jpg" title="Carl Jung" height="300" width="400">
+</p>
+
  
 Este vídeo corresponde a una supuesta enseñanza de las tablas de esmeralda de thoth (es un Dios venerado por los egipcio y a quien realmente hace referencia es al mismo hermes trismegistro) os lo he sugerido, dado que tiene algunas afirmaciones de las que podéis aprender bastante.
 [(Vídeo 5)Las tablas esmeralda de Thoth](https://www.youtube.com/watch?v=IBOA8e9qV7g)
